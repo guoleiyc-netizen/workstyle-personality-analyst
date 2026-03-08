@@ -60,6 +60,7 @@ Read when needed:
 - `references/transcript-cues.md` for transcript inference or hybrid mode
 - `references/validation-questions.md` when evidence is incomplete or follow-up questions are useful
 - `references/output-templates.md` when the user wants a polished report shape
+- `references/report-standards.md` when the user wants a stronger formal deliverable
 - `references/use-cases.md` when you need scenario-specific framing
 - `references/case-examples.md` when you need concrete output patterns
 - `references/trigger-examples.md` when the trigger boundary is unclear
@@ -107,6 +108,7 @@ Use the templates in `assets/templates/` when the user wants a formal deliverabl
 - `short-read.md` for a quick interpretation
 - `hiring-read.md` for candidate review
 - `coaching-read.md` for coaching or self-reflection
+- `team-collaboration-read.md` for pair or team analysis
 
 ## Guardrails
 

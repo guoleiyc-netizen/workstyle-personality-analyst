@@ -64,6 +64,23 @@ workstyle-personality-analyst/
 - short read
 - hiring read
 - coaching read
+- team collaboration read
+
+## Quick use cases
+
+This skill is most useful when the user asks for things like:
+
+- interpret a Big Five report
+- infer likely workstyle from an interview or transcript
+- assess collaboration risks or management suggestions
+- generate a formal personality / workstyle report
+- turn personality information into practical hiring, coaching, consulting, or team guidance
+
+## Version status
+
+Current repository baseline: **v1.0.0**
+
+This version is intended to be the first public, reusable, GitHub-ready release of the project.
 
 ## Intended environments
 
