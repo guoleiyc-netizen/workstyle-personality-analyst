@@ -82,6 +82,16 @@ Current repository baseline: **v1.0.0**
 
 This version is intended to be the first public, reusable, GitHub-ready release of the project.
 
+## Planned next issues
+
+Initial issue drafts are stored in:
+
+- `docs/issues/01-package-skill-release.md`
+- `docs/issues/02-improve-trigger-boundary.md`
+- `docs/issues/03-add-real-world-cases.md`
+
+These drafts can be copied into GitHub Issues or used as the repository’s initial roadmap.
+
 ## Intended environments
 
 This skill is written in a platform-neutral way and is intended to work well in environments such as:
