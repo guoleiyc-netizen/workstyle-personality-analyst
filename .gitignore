@@ -1,7 +1,28 @@
+# System files
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Logs and temp files
 *.log
 *.tmp
-*.skill
+
+# Build outputs
 dist/
+*.skill
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude Code local config
+.claude/
+
+# Node modules (if any scripts added later)
+node_modules/
+
+# OS generated files
+*~
+ehthumbs.db

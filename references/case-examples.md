@@ -2,6 +2,16 @@
 
 Use this file when you need concrete output patterns.
 
+## Table of Contents
+
+- [Example 1: Self-reflection](#example-1-self-reflection)
+- [Example 2: Hiring](#example-2-hiring)
+- [Example 3: Team collaboration](#example-3-team-collaboration)
+- [Example 4: Client / stakeholder analysis](#example-4-client--stakeholder-analysis)
+- [Output quality checklist](#output-quality-checklist)
+
+---
+
 ## Example 1: Self-reflection
 
 ### Input
@@ -19,6 +29,8 @@ Use this file when you need concrete output patterns.
 - tie each tendency to observed behavior
 - translate into work implications
 - end with behavioral experiments
+
+---
 
 ## Example 2: Hiring
 
@@ -38,6 +50,8 @@ Use this file when you need concrete output patterns.
 - separate evidence from assumption
 - include at least 3 validation questions
 
+---
+
 ## Example 3: Team collaboration
 
 ### Input
@@ -56,6 +70,8 @@ Use this file when you need concrete output patterns.
 - map differences into operating style
 - suggest one or two practical collaboration rules
 
+---
+
 ## Example 4: Client / stakeholder analysis
 
 ### Input
@@ -73,3 +89,17 @@ Use this file when you need concrete output patterns.
 - infer cautiously
 - point out weak evidence
 - give suggestions for how to communicate next
+
+---
+
+## Output quality checklist
+
+For any case output, verify:
+
+- [ ] Evidence is cited for each major claim
+- [ ] Confidence level is labeled
+- [ ] Alternative explanations are considered
+- [ ] No clinical or diagnostic language
+- [ ] Practical implications are included
+- [ ] Uncertainties are acknowledged
+- [ ] No stereotyping or deterministic labeling
